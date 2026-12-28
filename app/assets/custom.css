@@ -99,3 +99,44 @@ div[class*="tooltip"],
     --ag-row-hover-color: #343a40;
     --ag-font-family: Roboto, "Helvetica Neue", Arial, sans-serif;
 }
+
+/* Same typography in the light (Cerulean) and dark (Darkly) themes.
+   Darkly uses larger h1-h3 headings and the Lato font by default.
+   The html prefix outranks the theme rules whatever the load order. */
+html:root {
+    --bs-font-sans-serif: system-ui, -apple-system, "Segoe UI", Roboto,
+        "Helvetica Neue", "Noto Sans", "Liberation Sans", Arial, sans-serif;
+    --bs-body-font-size: 1rem;
+}
+
+html h1,
+html .h1 {
+    font-size: calc(1.375rem + 1.5vw);
+}
+
+html h2,
+html .h2 {
+    font-size: calc(1.325rem + 0.9vw);
+}
+
+html h3,
+html .h3 {
+    font-size: calc(1.3rem + 0.6vw);
+}
+
+@media (min-width: 1200px) {
+    html h1,
+    html .h1 {
+        font-size: 2.5rem;
+    }
+
+    html h2,
+    html .h2 {
+        font-size: 2rem;
+    }
+
+    html h3,
+    html .h3 {
+        font-size: 1.75rem;
+    }
+}
