@@ -1306,6 +1306,19 @@ tabs = dbc.Tabs(
                                         },
                                     )
                                 ),
+                                html.Div(
+                                    dcc.Link(
+                                        "Scope Probe Arm Composer",
+                                        href="/scope_probe_arm",
+                                        style={
+                                            "display": "block",
+                                            "margin-bottom": "10px",
+                                            "color": "#007bff",
+                                            "text-decoration": "none",
+                                            "font-size": "16px",
+                                        },
+                                    )
+                                ),
                             ],
                             style={"padding": "20px"},
                         ),
